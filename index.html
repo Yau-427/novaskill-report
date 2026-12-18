@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaSkill: решение об отделе продаж</title>
+<meta name="claude:search" content="Интерактивный лендинг-отчёт для вымышленной онлайн-школы NovaSkill: стоит ли переходить от аутсорсингового отдела продаж к своей команде. Чёрная студийная эстетика гиперкара, титановая панель со 176 лампочками-заявками, циферблат суток, воронка, ползунок штата и рекомендация пилота. Дашборд, отчёт для коммерческого директора, тестовое задание.">
+<meta name="description" content="Стоит ли NovaSkill переходить от аутсорсингового отдела продаж к своей команде: интерактивный отчёт и рекомендация пилота.">
+<meta property="og:title" content="NovaSkill: решение об отделе продаж">
+<meta property="og:description" content="176 заявок в день, за 15 минут ответ получают 11. Пилот своей команды на четверть потока.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -12 144 124'%3E%3Crect x='-10' y='-12' width='144' height='124' rx='16' fill='%23000'/%3E%3Cpath fill='%23fff' d='M0 100V16A16 16 0 0 1 16 0H20L40 58V0H58V84A16 16 0 0 1 42 100H38L18 42V100Z'/%3E%3Cpath fill='%23fff' d='M82 0H118L124.2 18H84V41H108A16 16 0 0 1 124 57V84A16 16 0 0 1 108 100H72.2L66 82H106V59H82A16 16 0 0 1 66 43V16A16 16 0 0 1 82 0Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@200;300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Студия: чистый чёрный, один свет, монохром. Единственный цвет — матовый металлический красный (проблема). Колонка до 1440 px. */
+:root{color-scheme:dark;--bg:#000;--panel:#0b0c0e;--line:rgba(255,255,255,.16);--ink:#fff;--ink2:#b5b5b5;--ink3:#8c8c8c;--lamp:#dfe8ff;--red:#b02a33;--red-hi:#e0565e;--red-lo:#74131a;--disp:'Fira Sans Extra Condensed','Arial Narrow',sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--mono);font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--disp);text-transform:uppercase;text-wrap:balance;font-weight:500;letter-spacing:.01em}
+.wrap{max-width:1440px;margin:0 auto;padding:0 56px}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3)}
+.red{background:linear-gradient(180deg,var(--red-hi) 0%,var(--red) 46%,var(--red-lo) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+button,a{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (max-width:720px){.wrap{padding:0 20px}body{font-size:14px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:96px;gap:24px}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none}
+.brand .bar{width:1px;height:26px;background:rgba(255,255,255,.3)}
+.brand b{font:600 15px var(--disp);letter-spacing:.3em}
+.date{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9a9a9a}
+.navbox{position:sticky;top:12px;z-index:30;display:flex;justify-content:center;pointer-events:none;margin-top:-72px;height:48px}
+.nav{pointer-events:auto;display:flex;gap:2px;padding:5px;background:#fff;border-radius:8px;max-width:calc(100vw - 32px);overflow-x:auto;scrollbar-width:none;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;padding:8px 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#000;text-decoration:none;border-radius:4px}
+.nav a[aria-current="true"]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px}
+.nav a.last{background:#e8e8e8}
+@media (max-width:1100px){.date{display:none}.navbox{margin-top:-8px}}
+@media (max-width:720px){.top .wrap{height:72px}.brand b{font-size:13px}.navbox{margin-top:0}}
+</style>
+<header class="top"><div class="wrap">
+<a class="brand" href="#s176" aria-label="NovaSkill — к началу"><svg width="40" height="32" viewBox="0 0 124 100" aria-hidden="true"><path fill="#fff" d="M0 100V16A16 16 0 0 1 16 0H20L40 58V0H58V84A16 16 0 0 1 42 100H38L18 42V100Z"/><path fill="#fff" d="M82 0H118L124.2 18H84V41H108A16 16 0 0 1 124 57V84A16 16 0 0 1 108 100H72.2L66 82H106V59H82A16 16 0 0 1 66 43V16A16 16 0 0 1 82 0Z"/></svg><span class="bar"></span><b>NOVASKILL</b></a>
+<span class="date">Июнь — август 2026</span>
+</div></header>
+<div class="navbox"><nav class="nav" aria-label="Разделы отчёта">
+<a href="#s176" data-sec="s176" aria-current="true">176</a><a href="#flow" data-sec="flow">Поток</a><a href="#time" data-sec="time">Время</a><a href="#funnel" data-sec="funnel">Воронка</a><a href="#staff" data-sec="staff">Штат</a><a href="#decision" data-sec="decision" class="last">Решение</a>
+</nav></div>
+
+<style>
+.hero{position:relative;padding:72px 0 56px;overflow:hidden;background:radial-gradient(ellipse 60% 70% at 70% -10%,rgba(150,170,205,.16),transparent 70%)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:screen;animation:grain .9s steps(3) infinite;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+@keyframes grain{0%{transform:translate(0,0)}33%{transform:translate(-7px,5px)}66%{transform:translate(6px,-4px)}100%{transform:translate(0,0)}}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:24px 72px;align-items:start}
+.hero h1{font-size:60px;line-height:1;margin-top:16px}
+.hero h1 .dim{color:#8f8f8f}
+.lead{margin-top:22px;max-width:470px;color:var(--ink2);line-height:1.65}
+.card{border:1px solid var(--line);border-radius:4px;background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.02))}
+.verdict{margin-top:30px;padding:22px 24px;display:flex;flex-direction:column;gap:10px}
+.verdict .t{font:400 24px/1.18 var(--disp)}
+.verdict .s{font-size:13px;line-height:1.5;color:#9b9b9b}
+.btn{display:inline-flex;align-items:center;gap:16px;padding:16px 26px;background:transparent;color:#fff;border:1px solid #fff;border-radius:2px;font:500 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:#000}
+.hero .btn{margin-top:26px}
+.plate-head{display:flex;justify-content:space-between;gap:16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin-bottom:14px}
+.plate{position:relative;aspect-ratio:692/492;width:100%}
+.plate canvas{position:absolute;inset:0;width:100%;height:100%;display:block;border-radius:8px}
+.median{position:absolute;left:50%;top:-6px;bottom:-26px;border-left:1px dashed rgba(255,255,255,.45);pointer-events:none}
+.axis{position:relative;height:22px;margin-top:10px;font-size:12px;color:#9a9a9a}
+.axis span{position:absolute;top:0;white-space:nowrap}
+.axis i{position:absolute;top:-8px;width:1px;height:7px;background:#9a9a9a}
+.sm{display:none}
+@media (max-width:720px){.lg{display:none}.sm{display:inline}}
+.legend{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;font-size:12px;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:10px}
+.tip{position:absolute;z-index:5;pointer-events:none;padding:8px 10px;background:#fff;color:#000;font-size:12px;line-height:1.4;border-radius:2px;white-space:nowrap;opacity:0;transform:translate(-50%,calc(-100% - 14px));transition:opacity .12s}
+.specs{grid-column:1 / -1;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
+.spec .n{font:300 54px/1 var(--disp);display:flex;align-items:baseline;gap:10px}
+.spec .n small{font:400 12px var(--mono);color:#9a9a9a}
+.spec p{margin-top:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+@media (max-width:1100px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-text{max-width:620px}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.hero{padding:24px 0 40px}.hero h1{font-size:38px}.lead{font-size:13.5px}.verdict .t{font-size:20px}.hero .btn{width:100%;justify-content:space-between}.plate-head{font-size:9px;letter-spacing:.14em}.axis{font-size:10px}.legend{gap:8px 16px;font-size:11px}.spec .n{font-size:40px}.median{bottom:-20px}}
+</style>
+<section class="hero" id="s176" aria-labelledby="h176">
+<div class="grain" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="eyebrow">01 · Один день августа · тёплые контакты</p>
+<h1 id="h176">176 заявок в день.<br><span class="dim">За 15 минут ответ получают </span><span class="red">11.</span></h1>
+<p class="lead">Остальные ждут человека в среднем 8 ч 40 мин, хотя людей у подрядчика хватает.</p>
+<div class="card verdict">
+<p class="eyebrow" style="font-size:11px">Решение</p>
+<p class="t">Пилот: каждая четвёртая заявка — своей команде, в равных условиях с подрядчиком.</p>
+<p class="s">О полном переходе решаем по результату пилота.</p>
+</div>
+<button class="btn" type="button" data-open-rec>Показать рекомендацию<svg width="18" height="12" viewBox="0 0 18 12" fill="none" aria-hidden="true"><path d="M1 6h15M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></button>
+</div>
+<div class="hero-plate">
+<div class="plate-head"><span><span class="lg">176 заявок · </span>1 точка = 1 заявка</span><span><span class="lg">Слева направо — время до ответа</span><span class="sm">время до ответа →</span></span></div>
+<div class="plate" id="plate" role="img" aria-label="Сетка из 176 точек. 11 точек в первой колонке — ответ за 15 минут. Половина заявок, справа от середины, ждёт дольше 8 часов 40 минут. Каждая четвёртая точка обведена — пилот своей команды, 44 заявки в день.">
+<canvas id="plateGL" aria-hidden="true"></canvas>
+<div class="median" aria-hidden="true"></div>
+<div class="tip" id="tip" aria-hidden="true"></div>
+</div>
+<div class="axis">
+<i style="left:9.54%"></i><span style="left:calc(9.54% + 6px)">15 мин</span>
+<i style="left:35.29%"></i><span style="left:calc(35.29% + 6px)">3 ч</span>
+<span style="left:calc(50% + 6px);color:#fff"><span class="lg">8 ч 40 мин — медиана</span><span class="sm">8:40 медиана</span></span>
+<span style="right:3.76%">дольше<span class="lg"> →</span></span>
+</div>
+<div class="legend">
+<span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#dfe8ff"/></svg>Ответ за 15 мин — 11</span>
+<span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="#1a1e26" stroke="#6b6f78"/></svg>Ждут дольше — 165</span>
+<span><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="3.5" fill="#3a3f4a"/><circle cx="9" cy="9" r="7.5" fill="none" stroke="#fff"/></svg>Пилот, каждая 4-я — 44</span>
+</div>
+</div>
+<div class="specs">
+<div class="spec"><div class="n">8:40<small>ч:мин</small></div><p>Медиана первого ответа</p></div>
+<div class="spec"><div class="n">9,2 → 7</div><p>Менеджеров в смене: есть → нужно</p></div>
+<div class="spec"><div class="n">64 %</div><p>Заявок с 18:30 до 22:30</p></div>
+<div class="spec"><div class="n">44<small>в день</small></div><p>Заявки в пилоте своей команды</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.sec{padding:112px 0 24px;scroll-margin-top:64px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px;margin-bottom:44px}
+.sec-head h2{font-size:44px;line-height:1.02;margin-top:14px;max-width:760px}
+.sec-head .sub{margin-top:14px;max-width:620px;color:var(--ink2)}
+.seg{display:inline-flex;padding:4px;border:1px solid rgba(255,255,255,.28);border-radius:4px;gap:2px;flex-wrap:wrap}
+.seg button{background:transparent;border:0;border-radius:2px;padding:10px 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);cursor:pointer}
+.seg button[aria-pressed="true"]{background:#fff;color:#000}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi{padding:24px 24px 22px 0}
+.kpi+.kpi{padding-left:24px;border-left:1px solid var(--line)}
+.kpi .v{font:300 54px/1 var(--disp)}
+.kpi .d{margin-top:8px;font-size:12px;color:#fff;min-height:19px}
+.kpi p{margin-top:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.flow-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;margin-top:32px}
+.chart{padding:24px 24px 18px}
+.chart h3,.launch h3{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.bars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;height:240px;margin-top:20px;align-items:end}
+.mon{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:8px;background:none;border:0;padding:0;cursor:pointer}
+.mon .pair{display:flex;align-items:flex-end;gap:6px;width:100%;justify-content:center;height:180px}
+.mon .b{width:38%;max-width:72px;border-radius:2px 2px 0 0;background:#2c2f35;transition:height .45s ease,background .2s}
+.mon .b.hot{width:16%;max-width:30px;background:#2c2f35}
+.mon[aria-pressed="true"] .b{background:#fff}
+.mon[aria-pressed="true"] .b.hot{background:var(--lamp);opacity:.6}
+.mon .lab{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.mon[aria-pressed="true"] .lab{color:#fff}
+.mon .val{font:300 24px/1 var(--disp)}
+.chart .note{margin-top:14px;font-size:12px;color:var(--ink3)}
+.launch{padding:24px;display:flex;flex-direction:column;gap:16px}
+.lrow{display:grid;grid-template-columns:120px minmax(0,1fr) 56px;align-items:center;gap:12px;font-size:12px;color:var(--ink2)}
+.ltrack{height:8px;background:#1a1c20;border-radius:1px;overflow:hidden}
+.ltrack i{display:block;height:100%;background:#fff}
+.lrow b{font:300 26px/1 var(--disp);color:#fff;text-align:right}
+.launch .note{font-size:12px;line-height:1.5;color:var(--ink3)}
+@media (max-width:1100px){.flow-grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){padding-left:0;border-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:720px){.sec{padding-top:80px}.sec-head{margin-bottom:28px}.sec-head h2{font-size:30px}.kpi{padding:18px 12px 16px 0}.kpi+.kpi{padding-left:12px}.kpi:nth-child(3){padding-left:0}.kpi .v{font-size:38px}.kpi p{font-size:10px;letter-spacing:.12em}.bars{height:200px}.mon .pair{height:140px}.chart,.launch{padding:18px}.lrow{grid-template-columns:96px minmax(0,1fr) 44px}.seg button{padding:10px 12px}}
+</style>
+<section class="sec" id="flow" aria-labelledby="hflow"><div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">02 · Поток обращений</p><h2 id="hflow">За лето поток вырос почти вдвое</h2></div>
+<div class="seg" role="group" aria-label="Период" id="segPeriod">
+<button type="button" data-period="jun" aria-pressed="false">Июнь</button><button type="button" data-period="jul" aria-pressed="false">Июль</button><button type="button" data-period="aug" aria-pressed="true">Август</button>
+</div>
+</div>
+<div class="kpis">
+<div class="kpi"><div class="v" id="kWarm">176</div><div class="d" id="kWarmD">+91 % к июню</div><p>Тёплых контактов в день</p></div>
+<div class="kpi"><div class="v" id="kHot">18</div><div class="d" id="kHotD">+100 % к июню</div><p>Горячих заявок в день</p></div>
+<div class="kpi"><div class="v" id="kRatio">9,8</div><div class="d">тёплых на одну горячую</div><p>Контактов на горячую</p></div>
+<div class="kpi"><div class="v" id="kPer">19</div><div class="d">при 9,2 менеджера в смене</div><p>Контактов на менеджера</p></div>
+</div>
+<div class="flow-grid">
+<div class="card chart">
+<h3>Заявки в день по месяцам</h3>
+<div class="bars" id="bars">
+<button type="button" class="mon" data-period="jun" aria-pressed="false" aria-label="Июнь: 92 тёплых, 9 горячих"><span class="val">92</span><span class="pair"><span class="b" style="height:52%"></span><span class="b hot" style="height:5%"></span></span><span class="lab">Июнь</span></button>
+<button type="button" class="mon" data-period="jul" aria-pressed="false" aria-label="Июль: 127 тёплых, 14 горячих"><span class="val">127</span><span class="pair"><span class="b" style="height:72%"></span><span class="b hot" style="height:8%"></span></span><span class="lab">Июль</span></button>
+<button type="button" class="mon" data-period="aug" aria-pressed="true" aria-label="Август: 176 тёплых, 18 горячих"><span class="val">176</span><span class="pair"><span class="b" style="height:100%"></span><span class="b hot" style="height:10%"></span></span><span class="lab">Август</span></button>
+</div>
+<p class="note">Широкий столбик — тёплые контакты, узкий — горячие заявки, одна шкала.</p>
+</div>
+<div class="card launch">
+<h3>День живого запуска</h3>
+<div class="lrow"><span>Обычный день</span><span class="ltrack"><i style="width:25.5%"></i></span><b>176</b></div>
+<div class="lrow"><span>Запуск, среднее</span><span class="ltrack"><i style="width:60.9%"></i></span><b>420</b></div>
+<div class="lrow"><span>Запуск, пик</span><span class="ltrack"><i style="width:100%"></i></span><b>690</b></div>
+<p class="note">Контактов в 2,4–3,9 раза больше, чем в обычный августовский день, горячих заявок — до 86. Пик обычно длится 2 дня.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.time-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.dial{width:100%;max-width:420px;margin:0 auto;display:block}
+.dial-legend{display:flex;flex-direction:column;gap:8px;margin:18px auto 0;max-width:420px;font-size:12px;color:var(--ink2)}
+.dial-legend span{display:flex;align-items:center;gap:10px}
+.speed .big{font:300 88px/1 var(--disp)}
+.speed .big + p{margin-top:10px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.meters{margin-top:36px;display:flex;flex-direction:column;gap:22px}
+.meter .row{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--ink2)}
+.meter .row b{font:300 30px/1 var(--disp);color:#fff;white-space:nowrap}
+.meter .track{margin-top:10px;height:6px;background:#1a1c20;border-radius:1px;overflow:hidden}
+.meter .track i{display:block;height:100%;background:#fff}
+.meter.auto .track i{background:#5c616b}
+.speed .note{margin-top:28px;font-size:12px;line-height:1.55;color:var(--ink3);max-width:560px}
+@media (max-width:1100px){.time-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.speed .big{font-size:64px}.meter .row b{font-size:24px}}
+</style>
+<section class="sec" id="time" aria-labelledby="htime"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">03 · Время и скорость</p><h2 id="htime">Две трети заявок приходят за 4 вечерних часа</h2><p class="sub">Отдел работает 7 дней в неделю, но человек отвечает с опозданием на ночь.</p></div></div>
+<div class="time-grid">
+<div>
+<svg class="dial" id="dial" viewBox="0 0 400 400" role="img" aria-label="Циферблат суток: дуга с 18:30 до 22:30 — 64 процента заявок. Пунктиром — 8 часов 40 минут ожидания для заявки, пришедшей в 20:30."></svg>
+<div class="dial-legend">
+<span><svg width="28" height="8" aria-hidden="true"><rect y="1" width="28" height="6" fill="#fff"/></svg>18:30–22:30 — 64 % заявок</span>
+<span><svg width="28" height="8" aria-hidden="true"><path d="M0 4h28" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="3 3"/></svg>8 ч 40 мин ожидания: заявка из 20:30 получает ответ около 05:10 (иллюстрация медианы)</span>
+</div>
+</div>
+<div class="speed">
+<div class="big">8 ч 40 мин</div>
+<p>Медиана первого касания</p>
+<div class="meters">
+<div class="meter"><div class="row"><span>Получают ответ за 15 минут</span><b>6 %</b></div><div class="track"><i style="width:6%"></i></div></div>
+<div class="meter"><div class="row"><span>Получают ответ за 3 рабочих часа</span><b>34 %</b></div><div class="track"><i style="width:34%"></i></div></div>
+<div class="meter auto"><div class="row"><span>Сообщений, где первой отвечает только автоматика</span><b>65 %</b></div><div class="track"><i style="width:65%"></i></div></div>
+</div>
+<p class="note">После автоответа человек подключается позже или не подключается. Пиковая нагрузка запуска обычно длится 2 дня.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.funnel{padding:28px 28px 24px}
+.fhead{display:grid;grid-template-columns:minmax(0,1fr) 96px 120px;gap:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.fhead span:nth-child(n+2){text-align:right}
+.frow{display:grid;grid-template-columns:minmax(0,1fr) 96px 120px;gap:8px 16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.frow .name{font-size:13px;color:var(--ink2)}
+.frow .track{grid-column:1 / 2;height:10px;background:#16181c;border-radius:1px;overflow:hidden}
+.frow .track i{display:block;height:100%;background:#fff;transition:width .45s ease}
+.frow b{grid-row:1 / 3;grid-column:2;font:300 40px/1 var(--disp);text-align:right}
+.frow .day{grid-row:1 / 3;grid-column:3;font-size:13px;color:var(--ink2);text-align:right}
+.finsight{margin-top:22px;font:400 22px/1.3 var(--disp);max-width:820px}
+@media (max-width:720px){.funnel{padding:18px}.fhead,.frow{grid-template-columns:minmax(0,1fr) 56px 70px;gap:6px 10px}.frow b{font-size:30px}.frow .day{font-size:11px}.finsight{font-size:19px}}
+</style>
+<section class="sec" id="funnel" aria-labelledby="hfunnel"><div class="wrap">
+<div class="sec-head">
+<div><p class="eyebrow">04 · Воронка</p><h2 id="hfunnel">Горячая заявка оплачивается в 6 раз чаще тёплой</h2></div>
+<div class="seg" role="group" aria-label="Тип воронки" id="segFunnel">
+<button type="button" data-funnel="warm" aria-pressed="true">Тёплые контакты</button><button type="button" data-funnel="hot" aria-pressed="false">Горячие заявки</button>
+</div>
+</div>
+<div class="card funnel">
+<div class="fhead"><span>Этап</span><span>Из 100</span><span id="fDayHead">В день, август</span></div>
+<div id="frows"></div>
+</div>
+<p class="finsight" id="fInsight"></p>
+</div></section>
+
+<style>
+.staff-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:32px}
+.sim{padding:28px;display:flex;flex-direction:column;gap:22px}
+.sim h3,.calc h3{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.slider-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.slider-top label{font-size:13px;color:var(--ink2)}
+.slider-top output{font:300 64px/1 var(--disp)}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:#fff;cursor:pointer}
+.lamps{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:4px;align-items:center;position:relative;padding-top:6px}
+.lamps i{aspect-ratio:1;border-radius:50%;background:#1d2026;border:1px solid #3a3e46}
+.lamps i.on{background:#dfe8ff;border-color:#dfe8ff;box-shadow:0 0 8px rgba(190,210,255,.7)}
+.lamps i.need{outline:1px solid var(--red);outline-offset:2px}
+.sim-out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sim-out div{padding-top:14px;border-top:1px solid var(--line)}
+.sim-out b{display:block;font:300 34px/1 var(--disp)}
+.sim-out span{display:block;margin-top:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;font-size:13px;color:var(--ink2)}
+.pill{padding:6px 12px;border-radius:2px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid currentColor}
+.pill.deficit{color:#fff;background:linear-gradient(180deg,var(--red-hi),var(--red) 50%,var(--red-lo));border-color:var(--red)}
+.pill.balance{color:#000;background:#fff;border-color:#fff}
+.pill.reserve{color:var(--lamp)}
+.bridge{font-size:12px;line-height:1.55;color:var(--ink3)}
+.calc{padding:28px}
+.clist{margin:18px 0 0;padding:0;list-style:none}
+.clist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.clist .k{font-size:13px;color:#fff}
+.clist .f{grid-column:1;font-size:12px;color:var(--ink3)}
+.clist b{grid-row:1 / 3;grid-column:2;font:300 32px/1 var(--disp);white-space:nowrap}
+.clist li.key b{font-weight:400}
+.clist li.key .k{font-weight:500}
+.staff-note{margin-top:28px;font:400 22px/1.3 var(--disp);max-width:900px}
+@media (max-width:1100px){.staff-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.sim,.calc{padding:18px}.slider-top output{font-size:48px}.lamps{gap:2px}.clist b{font-size:24px}.staff-note{font-size:19px}}
+</style>
+<section class="sec" id="staff" aria-labelledby="hstaff"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">05 · Загрузка и штат</p><h2 id="hstaff">Людей хватает. Не хватает скорости</h2><p class="sub">Подвигайте ползунок: сколько менеджеров нужно в смене, чтобы закрыть поток.</p></div></div>
+<div class="staff-grid">
+<div class="card sim">
+<h3>Сценарий смены</h3>
+<div class="seg" role="group" aria-label="Нагрузка дня" id="segScen">
+<button type="button" data-scen="base" aria-pressed="true">Обычный день</button><button type="button" data-scen="launch" aria-pressed="false">Запуск</button><button type="button" data-scen="peak" aria-pressed="false">Пик запуска</button>
+</div>
+<div>
+<div class="slider-top"><label for="mgr">Менеджеров в смене</label><output id="mgrOut" for="mgr">9</output></div>
+<input type="range" id="mgr" min="3" max="30" step="1" value="9" aria-describedby="statusText">
+<div class="lamps" id="lamps" aria-hidden="true"></div>
+</div>
+<div class="sim-out">
+<div><b id="oLoad">5,3 ч</b><span>Работы на человека из 7 ч</span></div>
+<div><b id="oUtil">76 %</b><span>Загрузка смены</span></div>
+</div>
+<div class="status"><span class="pill reserve" id="oPill">Резерв</span><span id="statusText">Запас 2 чел. сверх минимума 7.</span></div>
+<p class="bridge" id="oBridge">48 ч полезной работы в день — это 176 заявок × ≈16 минут на заявку. Один менеджер даёт около 7 полезных часов за смену.</p>
+</div>
+<div class="card calc">
+<h3>Расчёт собственного штата</h3>
+<ul class="clist">
+<li><span class="k">Расчётная потребность в смене</span><span class="f">48 ч ÷ 7 ч = 6,9</span><b>7</b></li>
+<li><span class="k">Штат при 6 сменах в неделю</span><span class="f">7 в смене × 7 дней ÷ 6 смен = 8,2</span><b>9</b></li>
+<li class="key"><span class="k">Базовый штат при графике 5/2</span><span class="f">49 смен в неделю ÷ 5 = 9,8</span><b>10</b></li>
+<li class="key"><span class="k">С резервом на отпуска и болезни</span><span class="f">+20 % к базе — допущение, в данных процента нет</span><b>12</b></li>
+<li><span class="k">Пики запусков</span><span class="f">17–27 в смене, если нагрузка растёт с потоком. Оставляем подрядчику</span><b>17–27</b></li>
+<li><span class="k">Подрядчик сейчас</span><span class="f">12 в штате · 6,2 ч активности · 128 мин телефона в день на человека</span><b>9,2</b></li>
+</ul>
+</div>
+</div>
+<p class="staff-note">У подрядчика 9,2 × 6,2 ч = 57 ч активности в день при потребности 48 ч. Часов хватает — первый ответ всё равно приходит через 8 ч 40 мин.</p>
+</div></section>
+
+<style>
+.dec{padding:120px 0 64px;scroll-margin-top:64px}
+.thesis{font:500 44px/1.08 var(--disp);text-transform:uppercase;max-width:1100px;margin-top:14px;text-wrap:balance}
+.thesis .dim{color:#8f8f8f}
+.dec-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;margin-top:48px}
+.steps{padding:28px}
+.steps h3,.idea h3{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.steps ol{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.steps li::before{content:counter(s,decimal-leading-zero);font:300 28px/1 var(--disp);color:var(--ink3)}
+.steps b{display:block;font:500 19px/1.25 var(--disp);color:#fff;margin-bottom:6px}
+.steps p{font-size:13px;line-height:1.55;color:var(--ink2)}
+.side{display:flex;flex-direction:column;gap:24px}
+.idea{padding:24px}
+.idea p{margin-top:12px;font-size:13px;line-height:1.6;color:var(--ink2)}
+.idea .t{font:400 22px/1.2 var(--disp);color:#fff;margin-top:12px}
+.limits{font-size:12px;line-height:1.6;color:var(--ink3);padding:0 4px}
+@media (max-width:1100px){.dec-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:720px){.dec{padding:88px 0 48px}.thesis{font-size:28px}.steps,.idea{padding:18px}.steps li{grid-template-columns:36px minmax(0,1fr);gap:12px}}
+</style>
+<section class="dec" id="decision" aria-labelledby="hdec"><div class="wrap">
+<p class="eyebrow">06 · Решение</p>
+<h2 id="hdec" class="thesis">Переходить частично: <span class="dim">четверть потока — своей команде, в равных условиях с подрядчиком.</span> О полном переходе решаем по результату пилота.</h2>
+<div class="dec-grid">
+<div class="card steps">
+<h3>План пилота</h3>
+<ol>
+<li><div><b>Нанять 3 менеджеров</b><p>Каждая четвёртая заявка, около 44 в день, это 12 ч работы: 2 человека в смене, 3 в штате при графике 5/2. Вечер закрываем наймом в часовом поясе на 3–8 часов западнее клиентов — для них 18:30–22:30 становится обычным рабочим днём.</p></div></li>
+<li><div><b>Сделать условия равными</b><p>Одна CRM, один скрипт и одни продукты. Заявки делит система: каждая четвёртая — своей команде, остальные — подрядчику.</p></div></li>
+<li><div><b>Мерить три цифры</b><p>Долю ответов за 15 минут, медиану первого касания и оплаты из 100 за 14 дней. Скорость видна за неделю, разница в оплатах — примерно через 1,5–2 месяца.</p></div></li>
+<li><div><b>Решить через 2 месяца</b><p>Расширяем до половины потока, затем до своего отдела (10 человек, 12 с резервом), если своя команда отвечает за 15 минут хотя бы половине заявок и доводит до оплаты не меньше подрядчика. Если нет — возвращаем поток и меняем подрядчику расписание смен. Порог 50 % — наше допущение.</p></div></li>
+<li><div><b>Пики оставить подрядчику</b><p>В дни запуска нужно 17–27 человек в смене. Держать такой штат постоянно незачем.</p></div></li>
+</ol>
+</div>
+<div class="side">
+<div class="card idea">
+<h3>Отдельная идея</h3>
+<p class="t">ИИ-агент на первой линии</p>
+<p>Отвечает сразу, отделяет горячие заявки и передаёт их менеджеру без очереди, называя клиенту срок ответа. Сейчас на 65 % сообщений первой отвечает автоматика, но после неё человек часто не подключается.</p>
+<p>Сколько нагрузки снимет агент, в данных нет — это гипотеза для отдельной проверки, после пилота.</p>
+</div>
+<p class="limits">Ограничение данных: только три летних месяца, причины роста потока не названы. По ним не отличить устойчивый рост от сезонной волны, поэтому решение — пилот, а не полный переход сразу.</p>
+<a class="btn" href="#s176" style="align-self:flex-start">К началу<svg width="12" height="18" viewBox="0 0 12 18" fill="none" aria-hidden="true"><path d="M6 17V2M1 7l5-5 5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+</div>
+</div>
+</div></section>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:28px 0 40px;font-size:12px;line-height:1.6;color:var(--ink3)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+dialog{border:1px solid var(--line);border-radius:4px;padding:0;background:#0b0c0e;color:#fff;width:min(640px,calc(100vw - 32px));max-height:calc(100dvh - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.rec{padding:32px;display:flex;flex-direction:column;gap:20px}
+.rec h2{font-size:32px;line-height:1.05}
+.rec dl{margin:0;display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px 20px}
+.rec dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);padding-top:3px}
+.rec dd{margin:0;font-size:14px;line-height:1.55;color:var(--ink2)}
+.rec .acts{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;padding:16px 22px;border-radius:2px;font:500 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+@media (max-width:720px){.rec{padding:22px}.rec h2{font-size:26px}.rec dl{grid-template-columns:minmax(0,1fr);gap:4px}.rec dd{margin-bottom:10px}}
+</style>
+<footer class="foot"><div class="wrap">
+<span>Компания и цифры вымышлены — данные тестового задания, июнь–август 2026. Оценки помечены знаком ≈ или словом «допущение».</span>
+<span>NovaSkill · отчёт для коммерческого директора</span>
+</div></footer>
+
+<dialog id="rec" aria-labelledby="recTitle">
+<div class="rec">
+<p class="eyebrow">Рекомендация коммерческому директору</p>
+<h2 id="recTitle">Пилот своей команды на четверть потока</h2>
+<dl>
+<dt>Что</dt><dd>Каждая четвёртая заявка, около 44 в день, — своей команде из 3 человек, в равных условиях с подрядчиком.</dd>
+<dt>Почему</dt><dd>Людей у подрядчика хватает: 9,2 в смене при потребности 7. Но первый ответ приходит через 8 ч 40 мин, а за 15 минут — только у 6 % заявок.</dd>
+<dt>Когда решать</dt><dd>Через 2 месяца. Расширяем, если своя команда отвечает за 15 минут хотя бы половине заявок и доводит до оплаты не меньше подрядчика. Полный свой отдел — 10 человек, 12 с резервом.</dd>
+</dl>
+<div class="acts"><a class="btn" href="#decision" data-close-rec>К плану пилота</a><button class="ghost" type="button" data-close-rec>Закрыть</button></div>
+</div>
+</dialog>
+
+<script>
+(function () {
+  var P = {
+    jun: { name: 'июнь', gen: 'июне', warm: 92, hot: 9 },
+    jul: { name: 'июль', gen: 'июле', warm: 127, hot: 14 },
+    aug: { name: 'август', gen: 'августе', warm: 176, hot: 18 }
+  };
+  var F = {
+    warm: { first: 'Тёплый контакт', rates: [100, 64, 18, 7], key: 'warm' },
+    hot: { first: 'Горячая заявка', rates: [100, 82, 61, 43], key: 'hot' }
+  };
+  var STAGES = ['Начали диалог', 'Оформили заказ или внесли деньги', 'Полностью оплатили за 14 дней'];
+  var SCEN = {
+    base: { h: 48, contacts: 176, text: 'Обычный день августа' },
+    launch: { h: 48 * 420 / 176, contacts: 420, text: 'День запуска, в среднем 420 контактов' },
+    peak: { h: 48 * 690 / 176, contacts: 690, text: 'Пик запуска, 690 контактов' }
+  };
+  var S = { period: 'aug', funnel: 'warm', scen: 'base', n: 9 };
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (x, d) { return Number(x).toLocaleString('ru-RU', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); };
+  var press = function (root, attr, val) { root.querySelectorAll('[' + attr + ']').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute(attr) === val)); }); };
+
+  function renderPeriod() {
+    var p = P[S.period], j = P.jun;
+    press($('segPeriod'), 'data-period', S.period);
+    press($('bars'), 'data-period', S.period);
+    $('kWarm').textContent = fmt(p.warm);
+    $('kHot').textContent = fmt(p.hot);
+    $('kRatio').textContent = fmt(p.warm / p.hot, 1);
+    $('kPer').textContent = fmt(p.warm / 9.2);
+    var dw = Math.round((p.warm / j.warm - 1) * 100), dh = Math.round((p.hot / j.hot - 1) * 100);
+    $('kWarmD').textContent = S.period === 'jun' ? 'точка отсчёта' : '+' + dw + ' % к июню';
+    $('kHotD').textContent = S.period === 'jun' ? 'точка отсчёта' : '+' + dh + ' % к июню';
+    renderFunnel();
+  }
+  function renderFunnel() {
+    var f = F[S.funnel], p = P[S.period], base = p[f.key];
+    press($('segFunnel'), 'data-funnel', S.funnel);
+    $('fDayHead').textContent = 'В день, ' + p.name;
+    var names = [f.first].concat(STAGES), html = '';
+    for (var k = 0; k < 4; k++) {
+      var r = f.rates[k], n = base * r / 100;
+      html += '<div class="frow"><span class="name">' + names[k] + '</span><span class="track"><i style="width:' + r + '%"></i></span><b>' + r + '</b><span class="day">' + (k ? '≈' : '') + fmt(n) + '</span></div>';
+    }
+    $('frows').innerHTML = html;
+    var lost = Math.round(base * 0.36);
+    $('fInsight').textContent = S.funnel === 'warm'
+      ? '36 из 100 тёплых контактов не доходят до диалога. В ' + p.gen + ' это около ' + lost + ' человек в день — им нужен быстрый первый ответ.'
+      : 'Из 100 горячих заявок полностью оплачивают 43, из 100 тёплых — только 7. Горячей заявке нужен ответ человека в первые минуты.';
+  }
+  function renderStaff() {
+    var sc = SCEN[S.scen], need = Math.ceil(sc.h / 7 - 1e-9), per = sc.h / S.n, u = per / 7;
+    press($('segScen'), 'data-scen', S.scen);
+    $('mgr').value = S.n;
+    $('mgrOut').textContent = S.n;
+    $('oLoad').textContent = fmt(per, 1) + ' ч';
+    $('oUtil').textContent = fmt(u * 100) + ' %';
+    var pill = $('oPill'), txt;
+    if (u > 1) { pill.className = 'pill deficit'; pill.textContent = 'Дефицит'; txt = 'Не хватает ' + (need - S.n) + ' чел. в смене: нужно минимум ' + need + '.'; }
+    else if (u >= 0.85) { pill.className = 'pill balance'; pill.textContent = 'Баланс'; txt = 'Смена закрывает поток почти без запаса. Минимум — ' + need + '.'; }
+    else { pill.className = 'pill reserve'; pill.textContent = 'Резерв'; txt = 'Запас ' + (S.n - need) + ' чел. сверх минимума ' + need + '.'; }
+    $('statusText').textContent = txt;
+    $('oBridge').textContent = S.scen === 'base'
+      ? '48 ч полезной работы в день — это 176 заявок × ≈16 минут на заявку. Один менеджер даёт около 7 полезных часов за смену.'
+      : sc.text + ': ≈' + fmt(sc.h) + ' ч работы, если она растёт пропорционально контактам (допущение). Один менеджер даёт около 7 полезных часов за смену.';
+    var lamps = $('lamps').children;
+    for (var i = 0; i < lamps.length; i++) {
+      lamps[i].className = (i < S.n ? 'on' : '') + (i === Math.min(need, 30) - 1 ? ' need' : '');
+    }
+  }
+  function renderAll() { renderPeriod(); renderStaff(); }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('button, a');
+    if (!b) return;
+    if (b.dataset.period) { S.period = b.dataset.period; renderPeriod(); }
+    else if (b.dataset.funnel) { S.funnel = b.dataset.funnel; renderFunnel(); }
+    else if (b.dataset.scen) { S.scen = b.dataset.scen; renderStaff(); }
+    else if (b.hasAttribute('data-open-rec')) { var d = $('rec'); if (d.showModal) { if (!d.open) d.showModal(); } else d.setAttribute('open', ''); }
+    else if (b.hasAttribute('data-close-rec')) { var d2 = $('rec'); if (d2.close) d2.close(); else d2.removeAttribute('open'); }
+  });
+  $('rec').addEventListener('click', function (e) { if (e.target === this && this.close) this.close(); });
+  $('mgr').addEventListener('input', function (e) { S.n = parseInt(e.target.value, 10) || 9; renderStaff(); });
+  (function () { var l = $('lamps'), h = ''; for (var i = 0; i < 30; i++) h += '<i></i>'; l.innerHTML = h; })();
+
+  var secs = ['s176', 'flow', 'time', 'funnel', 'staff', 'decision'];
+  if ('IntersectionObserver' in window) {
+    var cur = 's176';
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) cur = en.target.id; });
+      document.querySelectorAll('.nav a').forEach(function (a) { a.setAttribute('aria-current', String(a.dataset.sec === cur)); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    secs.forEach(function (id) { var el = $(id); if (el) io.observe(el); });
+  }
+
+  function dial() {
+    var svg = $('dial'), cx = 200, cy = 200, R = 150, out = '';
+    var pt = function (h, r) { var a = h / 24 * Math.PI * 2 - Math.PI / 2; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
+    var arc = function (h0, h1, r) { var a = pt(h0, r), b = pt(h1, r), large = ((h1 - h0 + 24) % 24) > 12 ? 1 : 0; return 'M' + a[0].toFixed(2) + ' ' + a[1].toFixed(2) + 'A' + r + ' ' + r + ' 0 ' + large + ' 1 ' + b[0].toFixed(2) + ' ' + b[1].toFixed(2); };
+    out += '<defs><radialGradient id="dg" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#1c1f25"/><stop offset="1" stop-color="#07080a"/></radialGradient></defs>';
+    out += '<circle cx="200" cy="200" r="186" fill="url(#dg)" stroke="rgba(255,255,255,.18)"/>';
+    out += '<circle cx="200" cy="200" r="176" fill="none" stroke="rgba(255,255,255,.08)"/>';
+    for (var q = 0; q < 96; q++) {
+      var h = q / 4, major = q % 24 === 0, hour = q % 4 === 0;
+      var r0 = major ? 128 : hour ? 140 : 146, a = pt(h, r0), b = pt(h, 156);
+      out += '<line x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '" stroke="' + (hour ? '#9a9a9a' : '#4a4e56') + '" stroke-width="' + (major ? 2 : 1) + '"/>';
+    }
+    [['00', 0], ['06', 6], ['12', 12], ['18', 18]].forEach(function (l) { var p = pt(l[1], 108); out += '<text x="' + p[0].toFixed(1) + '" y="' + (p[1] + 5).toFixed(1) + '" text-anchor="middle" fill="#8c8c8c" font-family="IBM Plex Mono, monospace" font-size="13">' + l[0] + '</text>'; });
+    out += '<path d="' + arc(20.5, 29 + 1 / 6, 166) + '" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="4 5"/>';
+    var e = pt(5 + 1 / 6, 166);
+    out += '<circle cx="' + e[0].toFixed(1) + '" cy="' + e[1].toFixed(1) + '" r="5" fill="#000" stroke="#fff" stroke-width="1.5"/>';
+    out += '<path d="' + arc(18.5, 22.5, 151) + '" fill="none" stroke="rgba(223,232,255,.25)" stroke-width="22"/>';
+    out += '<path d="' + arc(18.5, 22.5, 151) + '" fill="none" stroke="#fff" stroke-width="10"/>';
+    var s = pt(20.5, 151);
+    out += '<circle cx="' + s[0].toFixed(1) + '" cy="' + s[1].toFixed(1) + '" r="4" fill="#000"/>';
+    out += '<text x="200" y="196" text-anchor="middle" fill="#fff" font-family="Fira Sans Extra Condensed, sans-serif" font-weight="300" font-size="72">64 %</text>';
+    out += '<text x="200" y="226" text-anchor="middle" fill="#8c8c8c" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">С 18:30 ДО 22:30</text>';
+    svg.innerHTML = out;
+  }
+  dial();
+
+  (function grain() {
+    var c = document.createElement('canvas'); c.width = c.height = 160;
+    var x = c.getContext('2d'), im = x.createImageData(160, 160);
+    for (var i = 0; i < im.data.length; i += 4) { var v = Math.random() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+    x.putImageData(im, 0, 0);
+    document.querySelector('.grain').style.backgroundImage = 'url(' + c.toDataURL('image/png') + ')';
+  })();
+
+  function lvl(i) { return i < 11 ? 1 : i < 60 ? 0.52 - 0.18 * (i - 11) / 49 : i < 88 ? 0.30 - 0.10 * (i - 60) / 28 : 0.15 - 0.13 * (i - 88) / 87; }
+  var plate = $('plate'), cv = $('plateGL'), tip = $('tip');
+  function geom() { var W = plate.clientWidth, H = plate.clientHeight, k = W / 692, m = 26 * k; return { W: W, H: H, k: k, m: m, cell: (W - 2 * m) / 16 }; }
+
+  plate.addEventListener('pointermove', function (e) {
+    var g = geom(), r = plate.getBoundingClientRect(), x = (e.clientX - r.left) * g.W / r.width, y = (e.clientY - r.top) * g.H / r.height;
+    var c = Math.floor((x - g.m) / g.cell), w = Math.floor((y - g.m) / g.cell);
+    if (c < 0 || w < 0 || c > 15 || w > 10) { tip.style.opacity = 0; return; }
+    var i = c * 11 + w;
+    var when = i < 11 ? 'ответ за 15 минут' : i < 60 ? 'ответ в течение 3 рабочих часов' : i < 88 ? 'ответ до 8 ч 40 мин' : 'ждёт дольше 8 ч 40 мин';
+    tip.textContent = 'Заявка ' + (i + 1) + ' из 176 · ' + when + (i % 4 === 0 ? ' · пилот' : '');
+    tip.style.left = Math.max(110, Math.min(g.W - 110, g.m + (c + 0.5) * g.cell)) + 'px';
+    tip.style.top = (g.m + w * g.cell) + 'px';
+    tip.style.opacity = 1;
+  });
+  plate.addEventListener('pointerleave', function () { tip.style.opacity = 0; });
+
+  function draw2D() {
+    var g = geom(), d = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(g.W * d); cv.height = Math.round(g.H * d);
+    var x = cv.getContext('2d'); if (!x) return;
+    x.setTransform(d, 0, 0, d, 0, 0);
+    x.fillStyle = '#0e0f12'; x.fillRect(0, 0, g.W, g.H);
+    x.strokeStyle = 'rgba(255,255,255,.035)'; x.lineWidth = 6 * g.k;
+    for (var s = -g.H; s < g.W + g.H; s += 22 * g.k) { x.beginPath(); x.moveTo(s, 0); x.lineTo(s + g.H * 0.38, g.H); x.stroke(); }
+    x.strokeStyle = 'rgba(255,255,255,.22)'; x.lineWidth = 1; x.strokeRect(0.5, 0.5, g.W - 1, g.H - 1);
+    var R = g.cell * 0.23;
+    for (var i = 0; i < 176; i++) {
+      var c = Math.floor(i / 11), w = i % 11, px = g.m + (c + 0.5) * g.cell, py = g.m + (w + 0.5) * g.cell, lv = lvl(i);
+      if (lv > 0.99) { var gl = x.createRadialGradient(px, py, 0, px, py, R * 3); gl.addColorStop(0, 'rgba(190,210,255,.45)'); gl.addColorStop(1, 'rgba(190,210,255,0)'); x.fillStyle = gl; x.beginPath(); x.arc(px, py, R * 3, 0, 7); x.fill(); }
+      x.beginPath(); x.arc(px, py, R + 2 * g.k, 0, 7); x.fillStyle = '#030304'; x.fill();
+      x.strokeStyle = 'rgba(255,255,255,' + (0.18 + 0.2 * lv) + ')'; x.lineWidth = 1.5 * g.k; x.stroke();
+      var v = Math.round(18 + 205 * Math.pow(lv, 1.25)), jg = x.createRadialGradient(px - R * 0.3, py - R * 0.35, 0, px, py, R);
+      jg.addColorStop(0, 'rgb(' + Math.min(255, v + 40) + ',' + Math.min(255, v + 48) + ',' + Math.min(255, v + 60) + ')'); jg.addColorStop(1, 'rgb(' + Math.round(v * 0.55) + ',' + Math.round(v * 0.6) + ',' + Math.round(v * 0.7) + ')');
+      x.beginPath(); x.arc(px, py, R, 0, 7); x.fillStyle = jg; x.fill();
+      if (i % 4 === 0) { x.beginPath(); x.arc(px, py, R + 6 * g.k, 0, 7); x.strokeStyle = 'rgba(255,255,255,.6)'; x.lineWidth = 1; x.stroke(); }
+    }
+  }
+
+  function startGL() {
+    var gl = null;
+    try { gl = cv.getContext('webgl', { alpha: false, antialias: false, preserveDrawingBuffer: true }); } catch (e) { gl = null; }
+    if (!gl) { draw2D(); window.addEventListener('resize', draw2D); return; }
+    var FS = ['precision highp float;',
+      'uniform vec2 uRes; uniform float uScale; uniform float uTime; uniform vec3 uGrid; uniform float uK;',
+      'float hash(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p, p+45.32); return fract(p.x*p.y); }',
+      'float lvl(float i){ if(i < 11.0) return 1.0; if(i < 60.0) return 0.52 - 0.18*(i-11.0)/49.0; if(i < 88.0) return 0.30 - 0.10*(i-60.0)/28.0; return 0.15 - 0.13*(i-88.0)/87.0; }',
+      'float sdBox(vec2 p, vec2 b, float r){ vec2 q = abs(p)-b+r; return length(max(q,0.0)) + min(max(q.x,q.y),0.0) - r; }',
+      'void main(){',
+      '  vec2 res = uRes/uScale; vec2 p = vec2(gl_FragCoord.x, uRes.y - gl_FragCoord.y)/uScale;',
+      '  float t = uTime, k = uK, cell = uGrid.z;',
+      '  vec2 dsp = (p - vec2(res.x*0.56, -res.y*0.45))*vec2(0.72, 1.0);',
+      '  float sg = res.x*0.85; float spot = exp(-dot(dsp,dsp)/(2.0*sg*sg));',
+      '  vec2 sdir = normalize(vec2(1.0, 0.38));',
+      '  float s0 = -420.0*k; float s1 = dot(res, sdir) + 420.0*k;',
+      '  float sweep = exp(-pow((dot(p, sdir) - mix(s0, s1, fract(t/11.0)))/(150.0*k), 2.0));',
+      '  float sd = sdBox(p - res*0.5, res*0.5 - vec2(1.0), 8.0*k);',
+      '  float plate = 1.0 - smoothstep(-0.5, 1.0, sd);',
+      '  vec2 sn = normalize(vec2(-0.38, 1.0)); float st = 0.5 + 0.5*cos(6.28318*dot(p, sn)/(22.0*k));',
+      '  vec3 ti = vec3(0.058,0.061,0.068) + vec3(0.022)*st + vec3(0.16,0.17,0.19)*pow(st,14.0)*sweep;',
+      '  ti += (hash(floor(p*vec2(0.35,2.5)/max(k,0.3))) - 0.5)*0.010;',
+      '  ti *= 0.75 + 1.0*spot;',
+      '  vec3 col = ti*plate;',
+      '  col += (1.0 - smoothstep(0.0, 1.6, abs(sd + 0.8)))*(0.07 + 0.42*sweep + 0.14*spot);',
+      '  vec2 ci = floor((p - uGrid.xy)/cell); float R = cell*0.23; vec3 halo = vec3(0.0);',
+      '  for(int dx = -1; dx <= 1; dx++){ for(int dy = -1; dy <= 1; dy++){',
+      '    vec2 c = ci + vec2(float(dx), float(dy));',
+      '    if(c.x < 0.0 || c.y < 0.0 || c.x > 15.0 || c.y > 10.0) continue;',
+      '    float i = c.x*11.0 + c.y; float lv = lvl(i);',
+      '    vec2 lp = p - (uGrid.xy + (c + 0.5)*cell); float d = length(lp);',
+      '    float pulse = 0.86 + 0.14*sin(t*1.3 + i*0.7);',
+      '    if(lv > 0.99) halo += vec3(0.62,0.76,1.0)*exp(-d/(R*1.2))*0.34*pulse;',
+      '    if(dx == 0 && dy == 0){',
+      '      vec2 nrm = lp/max(d, 0.001); float face = max(dot(nrm, normalize(vec2(-0.55,-0.83))), 0.0);',
+      '      col = mix(col, vec3(0.010), (1.0 - smoothstep(R + 2.0*k, R + 3.0*k, d))*plate);',
+      '      float ring = smoothstep(R + 0.2*k, R + 1.0*k, d)*(1.0 - smoothstep(R + 2.4*k, R + 3.2*k, d));',
+      '      col += ring*(0.09 + 0.55*face*(0.35 + sweep) + 0.22*sweep);',
+      '      float lvp = pow(lv, 1.25); float core = 1.0 - smoothstep(0.0, R, d);',
+      '      vec3 jc = mix(vec3(0.018,0.022,0.032), vec3(0.80,0.88,1.0), lvp)*(0.45 + 0.55*core);',
+      '      vec2 gp = lp - vec2(-0.32,-0.36)*R; float gs = 1.6*k;',
+      '      jc += exp(-dot(gp,gp)/(2.0*gs*gs))*(0.04 + 0.75*lvp + 0.35*sweep);',
+      '      jc += vec3(0.6,0.7,0.9)*0.10*(1.0 - smoothstep(0.0, 0.35, abs(lp.y/R + 0.15)))*sweep;',
+      '      if(lv > 0.99) jc = mix(jc, vec3(1.0), 0.4*core)*pulse;',
+      '      col = mix(col, jc, 1.0 - smoothstep(R - 1.0, R, d));',
+      '      if(mod(i, 4.0) < 0.5){',
+      '        float rr = R + 6.0*k;',
+      '        col += (1.0 - smoothstep(0.35*k, 1.1*k, abs(d - rr)))*(0.38 + 0.45*sweep);',
+      '        float tick = (1.0 - smoothstep(0.0, 0.14, abs(sin(2.0*atan(lp.y, lp.x)))))*step(rr + 1.6*k, d)*step(d, rr + 4.2*k);',
+      '        col += tick*0.5;',
+      '      }',
+      '    }',
+      '  }}',
+      '  col += halo;',
+      '  col += (hash(p + fract(t*7.0)*vec2(37.0, 91.0)) - 0.5)*0.045;',
+      '  gl_FragColor = vec4(max(col, 0.0), 1.0);',
+      '}'].join('\n');
+    var mk = function (type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; };
+    var vs = mk(gl.VERTEX_SHADER, 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'), fs = mk(gl.FRAGMENT_SHADER, FS);
+    var pr = gl.createProgram();
+    if (!vs || !fs) { draw2D(); return; }
+    gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { draw2D(); return; }
+    gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    var loc = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    var U = function (n) { return gl.getUniformLocation(pr, n); }, uT = U('uTime');
+    var size = function () {
+      var g = geom(), d = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = Math.max(1, Math.round(g.W * d)); cv.height = Math.max(1, Math.round(g.H * d));
+      gl.viewport(0, 0, cv.width, cv.height);
+      gl.uniform2f(U('uRes'), cv.width, cv.height); gl.uniform1f(U('uScale'), d);
+      gl.uniform3f(U('uGrid'), g.m, g.m, g.cell); gl.uniform1f(U('uK'), g.k);
+    };
+    size();
+    var draw = function (s) { gl.uniform1f(uT, s); gl.drawArrays(gl.TRIANGLES, 0, 3); };
+    var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var raf = 0, last = 0, visible = true, t0 = performance.now();
+    var loop = function (now) { raf = requestAnimationFrame(loop); if (now - last < 33) return; last = now; draw((now - t0) / 1000 + 3.2); };
+    var run = function () { cancelAnimationFrame(raf); raf = 0; if (mq && mq.matches) { draw(3.2); return; } if (visible) raf = requestAnimationFrame(loop); };
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; run(); }).observe(cv);
+    if (mq && mq.addEventListener) mq.addEventListener('change', run);
+    if ('ResizeObserver' in window) new ResizeObserver(function () { size(); draw((performance.now() - t0) / 1000 + 3.2); }).observe(plate);
+    draw(3.2); run();
+  }
+  startGL();
+
+  function start(data) { if (data && typeof data === 'object') { for (var key in S) if (key in data) S[key] = data[key]; } renderAll(); }
+  if (window.claude && window.claude.hot) {
+    window.claude.hot.snapshot(function () { return S; });
+    if (window.claude.hot.ready) window.claude.hot.ready(start); else start(window.claude.hot.data || {});
+  } else start({});
+})();
+</script>
+</body>
+</html>
